@@ -10,4 +10,6 @@ que se desciben a continuación:
 5. Canal: Medio físico que se emplea para transmitir el mensaje; este puede ser directo o indirecto.
 6. Contexto: Ambiente sobre el que se habla en el mensaje.
 
+
+
 ### Saber Más... La comunicación esta vinculada al concepto de comunidad y por lo tanto al de organización de las sociedades y al de colaboración.
