@@ -1,4 +1,4 @@
-## Formas de Comunicación.
+## Formas de Comunicación
 ### Verbal
 * Se refiere a la comunicación que se vale de la palabra, para dar el mensaje, puede ser oral o escrita. Ejemplo: Conversaciones, juntas, entrevistas, carta, entre otros.
 
