@@ -3,7 +3,7 @@ La comunicación es una necesidad básica, es un proceso mediante el cual dos o 
 
 ### Elementos que intervienen en el proceso de la comunicación.
 Para que el proceso de comunicación se realice entre los seres humanos, es necesario que intervengan seis elementos 
-que se desciben a continuación:
+que se describen a continuación:
 1. Emisor o Hablante: Persona que habla o escribe el mensaje.
 2. Receptor u Oyente: Persona que recibe el mensaje.
 3. Mensaje: Información o ideas que transmite el hablante.
